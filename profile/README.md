@@ -17,6 +17,8 @@
 
 One home for everything on your machine. UOP keeps all your local projects in one place with their git status, size and recent changes, and also tracks local AI models, running services and occupied ports, tools and disk usage. Open any project folder in one click. Light and dark themes.
 
+**[Download](https://github.com/asperastra-dev/uop/releases/latest)** for Windows, Linux and macOS · [Source code](https://github.com/asperastra-dev/uop)
+
 ### LLM Scheduler
 
 <img src="images/llm-scheduler.jpg" alt="LLM Scheduler showing a weekly calendar with tasks" width="100%">
